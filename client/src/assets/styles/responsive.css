@@ -1,0 +1,110 @@
+
+/* =================================
+   RESPONSIVE - GIAO DIEN DI DONG
+================================= */
+
+/* Tablet */
+
+@media screen and (max-width: 992px) {
+    .course-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sidebar {
+        width: 220px;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 768px) {
+    .auth-container {
+        padding: 15px;
+    }
+
+    .auth-box {
+        padding: 25px 20px;
+    }
+
+    .dashboard {
+        padding: 18px;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .dashboard-title {
+        font-size: 23px;
+    }
+
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+
+    .course-container {
+        padding: 18px;
+    }
+
+    .course-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .course-title {
+        font-size: 23px;
+    }
+
+    .course-search {
+        width: 100%;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .dashboard-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* Small mobile */
+
+@media screen and (max-width: 480px) {
+    .auth-title {
+        font-size: 21px;
+    }
+
+    .auth-logo h1 {
+        font-size: 24px;
+    }
+
+    .dashboard-card {
+        padding: 18px;
+    }
+
+    .dashboard-card p {
+        font-size: 25px;
+    }
+
+    .course-info {
+        padding: 15px;
+    }
+
+    .course-image {
+        height: 160px;
+    }
+}

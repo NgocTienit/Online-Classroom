@@ -1,0 +1,146 @@
+
+/* =================================
+   COURSE - KHOA HOC
+================================= */
+
+.course-container {
+    padding: 30px;
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+.course-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.course-title {
+    color: #1e293b;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.course-search {
+    width: 280px;
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+}
+
+.course-search:focus {
+    border-color: #2563eb;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.course-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+    transition: 0.25s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
+}
+
+.course-image {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #dbeafe;
+}
+
+.course-info {
+    padding: 20px;
+}
+
+.course-info h3 {
+    color: #1e293b;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.course-info p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.course-category {
+    display: inline-block;
+    padding: 6px 10px;
+    color: #1d4ed8;
+    background: #dbeafe;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.course-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 17px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.course-button:hover {
+    background: #1d4ed8;
+}
+
+.course-empty {
+    text-align: center;
+    padding: 50px 20px;
+    color: #64748b;
+}
+
+.course-form {
+    max-width: 700px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+}
+
+.course-form input,
+.course-form textarea,
+.course-form select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.course-form input:focus,
+.course-form textarea:focus,
+.course-form select:focus {
+    border-color: #2563eb;
+}
+
+.course-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
